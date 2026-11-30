@@ -1,3 +1,4 @@
+// A quiet margin before the machinery starts.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { deflateSync } from "node:zlib";
 
